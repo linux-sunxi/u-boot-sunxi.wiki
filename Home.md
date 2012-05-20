@@ -16,7 +16,7 @@ A10 boots the SPL loader from block 8. This then loads actual u-boot from block 
 
 You also need to partition the card. First partition should start at sector 2048.
 
-This version of u-boot supports boot.scr, and will look for it in the first partition <FAT> /boot.scr or <extX> /boot.scr or <extX> /boot/boot.scr.
+This version of u-boot supports boot.scr, and will look for it in the first partition *FAT* /boot.scr or *extX* /boot.scr or *extX* /boot/boot.scr.
 
 If no boot.scr is found then it will fall back on a default boot action which is
 
