@@ -6,7 +6,9 @@ u-boot for Allwinner A10
 
 **lichee/***   Unmodified mirrors of original Allwinner sources
 
-# How to make a bootable SD-card
+**wip/***      Work in progress temporary feature branches
+
+# How to make a bootable sunxi SD-card
 
 A10 boots the SPL loader from block 8. This then loads actual u-boot from block 32 onwards.
 
