@@ -8,15 +8,26 @@ u-boot for Allwinner A10
 
 **wip/***      Work in progress temporary feature branches
 
-# How to make a bootable sunxi SD-card
+# How to compile u-boot
 
-A10 boots the SPL loader from block 8. This then loads actual u-boot from block 32 onwards.
+You need a suitable gcc ARM Linux GNUEABI toolchain installed and added to your PATH.
+
+Then compile u-boot by running
 
     make sun4i CROSS_COMPILE=arm-none-linux-gnueabi-
-    dd if=spl/sun4i-spl.bin of=/dev/sdc bs=1024 seek=8
+
+or alternatively depending on how your toolchain is configured
+
+    make sun4i CROSS_COMPILE=arm-linux-gnueabi-
+
+# How to make a bootable sunxi SD-card
+
+A10 boots the SPL loader from block 8. This then loads actual u-boot from block 32 onwards, counted in 1KB blocks.
+
+    dd if=spl/sunxi-spl.bin of=/dev/sdc bs=1024 seek=8
     dd if=uboot.bin of=/dev/sdc bs=1024 seek=32
 
-You also need to partition the card. First partition should start at sector 2048.
+You also need to partition the card to store system.bin, uImage, boot.scr (optoinal) and rootfs partition there. First partition should start at sector 2048.
 
 This version of u-boot supports boot.scr, and will look for it in the first partition *FAT* /boot.scr or *extX* /boot.scr or *extX* /boot/boot.scr.
 
