@@ -25,7 +25,7 @@ or alternatively depending on how your toolchain is configured
 A10 boots the SPL loader from block 8. This then loads actual u-boot from block 32 onwards, counted in 1KB blocks.
 
     dd if=spl/sunxi-spl.bin of=/dev/sdc bs=1024 seek=8
-    dd if=uboot.bin of=/dev/sdc bs=1024 seek=32
+    dd if=u-boot.bin of=/dev/sdc bs=1024 seek=32
 
 You also need to partition the card to store system.bin, uImage, boot.scr (optoinal) and rootfs partition there. First partition should start at sector 2048.
 
