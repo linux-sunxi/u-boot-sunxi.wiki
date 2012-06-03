@@ -36,14 +36,13 @@ If no boot.scr is found then it will fall back to load script.bin & kernel from 
     fatload mmc 0 0x43000000 script.bin; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
 
 # Default environment
-        console=ttyS0,115200
-        root=/dev/mmcblk0p2
-        panic=10
-        extra=
-        init=/init
-        loglevel=8
-        setargs=setenv bootargs console=${console} root=${root} init=${init} loglevel=${loglevel} panic=${panic} ${extra}
-        kernel=uImage
-        boot.scr=if fatload mmc 0 0x44000000 boot.scr || ext2load mmc 0 0x44000000 boot.scr || ext2load mmc 0 0x44000000 boot/boot.scr; then source 0x44000000; fi; true
-        boot_mmc=fatload mmc 0 0x43000000 script.bin; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
-        bootcmd=run boot.scr setargs boot_mmc
+    console=ttyS0,115200
+    root=/dev/mmcblk0p2
+    panicarg=10
+    extraargs=
+    loglevel=8
+    setargs=setenv bootargs console=${console} root=${root} loglevel=${loglevel} ${panicarg} ${extraargs}
+    kernel=uImage
+    boot.scr=if fatload mmc 0 0x44000000 boot.scr || ext2load mmc 0 0x44000000 boot.scr || ext2load mmc 0 0x44000000 boot/boot.scr; then source 0x44000000; fi; true
+    boot_mmc=fatload mmc 0 0x43000000 script.bin; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
+    bootcmd=run boot.scr setargs boot_mmc
