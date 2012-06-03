@@ -31,7 +31,7 @@ You also need to partition the card to store system.bin, uImage, boot.scr (optoi
 
 This version of u-boot supports boot.scr, and will look for it in the first partition *FAT* /boot.scr or *extX* /boot.scr or *extX* /boot/boot.scr. boot.scr contains your needed uboot commands for loading script.bin, kernel. initrd (optional), setting kernel parameters and bootig.
 
-If no boot.scr is found then it will fall back to load script.bin & kernel from the first partition in FAT format
+If no boot.scr is found then it will fall back to load script.bin & kernel uImage from the first partition in FAT format
 
     fatload mmc 0 0x43000000 script.bin; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
 
