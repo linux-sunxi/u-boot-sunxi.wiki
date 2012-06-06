@@ -46,3 +46,13 @@ If no boot.scr is found then it will fall back to load script.bin & kernel uImag
     boot.scr=if fatload mmc 0 0x44000000 boot.scr || ext2load mmc 0 0x44000000 boot.scr || ext2load mmc 0 0x44000000 boot/boot.scr; then source 0x44000000; fi; true
     boot_mmc=fatload mmc 0 0x43000000 script.bin; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
     bootcmd=run boot.scr setargs boot_mmc
+
+# Storage map
+
+How the SD-Card is used by u-boot-mmc, counted in 1KB blocks:
+
+    start size
+      0   8KB Unused, available for partition table etc.
+      8  24KB Initial SPL loader
+     32 512KB u-boot
+    544 128KB environment
