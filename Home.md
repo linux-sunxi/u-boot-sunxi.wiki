@@ -10,6 +10,10 @@ u-boot for Allwinner A10
 
 **wip/update** Attempt to update to current u-boot version. It's known that SPL is not working well but you main u-boot binary should be fine. You can combine with an SPL built from the **sun4i** branch.
 
+# Tags/Releases
+
+**v2011.09-sun4i**
+
 # How to compile u-boot
 
 You need a suitable gcc ARM Linux GNUEABI toolchain installed and added to your PATH.
