@@ -35,7 +35,7 @@ A10 boots the SPL loader from block 8. This then loads actual u-boot from block 
 
 You also need to partition the card to store system.bin, uImage, boot.scr (optional) and rootfs partition there. First partition should start at sector 2048 to leave sufficient space for uboot & environment.
 
-This version of u-boot supports boot.scr, and will look for it in the first partition *FAT* /boot.scr or *extX* /boot.scr or *extX* /boot/boot.scr. boot.scr contains your needed uboot commands for loading script.bin, kernel. initrd (optional), setting kernel parameters and bootig.
+This version of u-boot supports boot.scr, and will look for it in the first partition *FAT* /boot.scr or *extX* /boot.scr or *extX* /boot/boot.scr. boot.scr contains your needed uboot commands for loading script.bin, kernel. initrd (optional), setting kernel parameters and booting.
 
 To create boot.scr first make a u-boot script boot.cmd with the u-boot commands you need for booting your system. An example follows:
 
@@ -79,3 +79,5 @@ How the SD-Card is used by u-boot-mmc, counted in 1KB blocks:
       8  24KB Initial SPL loader
      32 512KB u-boot
     544 128KB environment
+    672 352KB reserved
+    1024    - Free for partitions
