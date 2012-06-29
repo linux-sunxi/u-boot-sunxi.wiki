@@ -50,13 +50,23 @@ Then translate this to a boot.scr by using the mkimage command
 
 If no boot.scr is found then it will fall back to load script.bin & kernel uImage from the first partition in FAT format
 
-    fatload mmc 0 0x43000000 script.bin; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
+    fatload mmc 0 0x43000000 script.bin && fatload mmc 0 0x48000000 ${kernel} && watchdog 0 && bootm 0x48000000
+
+# Watchdog support
+
+This version of u-boot has built-in watchdog support. Be warned that If the kernel is not up and running within the watchdog timeout (approximately 20 seconds) then the watchdog will automatically reboot.
+
+If your OS do not support watchdog then you need to disable the watchdog before booting the kernel by adding
+
+    watchdog 0
+
+to your boot.scr script.
 
 # Default environment
 ```
 baudrate=115200                                                                       
 boot.scr=if fatload mmc 0 0x44000000 boot.scr || ext2load mmc 0 0x44000000 boot.scr || ext2load mmc 0 0x44000000 boot/boot.scr; then source 0x44000000; fi; true
-boot_mmc=fatload mmc 0 0x43000000 script.bin; fatload mmc 0 0x48000000 ${kernel}; bootm 0x48000000
+boot_mmc=fatload mmc 0 0x43000000 script.bin && fatload mmc 0 0x48000000 ${kernel} && watchdog 0 && bootm 0x48000000
 bootcmd=run boot.scr setargs boot_mmc                                                         
 bootdelay=3                                                                           
 console=ttyS0,115200                                                                  
