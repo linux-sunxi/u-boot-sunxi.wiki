@@ -39,7 +39,7 @@ You also need to partition the card to store system.bin, uImage, boot.scr (optio
 
 # uEnv.txt support
 
-This version of u-boot support uEnv.txt, and will look for it in the first partition *FAT* /boot.scr or *extX* /boot.scr or *extX* /boot/boot.scr. uEnv.txt contains variables on the form variable=value, one per line. If the variable uenvcmd is set then u-boot will run the commands listed in this variable.
+This version of u-boot support uEnv.txt, and will look for it in the first partition *FAT* /uEnv.txt or *extX* /uEnv.txt or *extX* /boot/uEnv.txt. uEnv.txt contains variables on the form variable=value, one per line. If the variable uenvcmd is set then u-boot will run the commands listed in this variable.
 
 # boot.scr support
 
