@@ -2,15 +2,11 @@ u-boot for Allwinner A10
 
 # Branch information:
 
-**sun4i**      Default branch. Most up to date. Supports booting from MMC only.
+**sunxi**      Default branch. Most up to date and supports both A10 and A13.
 
 **lichee/**    Unmodified mirrors of original Allwinner sources
 
-**wip/**       Work in progress temporary feature branches
-
-**wip/update** Attempt to update to current u-boot version. It's known that SPL is not working well but you main u-boot binary should be fine. You can combine with an SPL built from the **sun4i** branch.
-
-**wip/watchdog** Experimental watchdog support. Seems to break SPL somehow. You can combine with an SPL built from the **sun4i** branch.
+**wip/**       Work in progress temporary feature branches.
 
 # Tags/Releases
 
