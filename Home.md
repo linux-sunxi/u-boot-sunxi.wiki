@@ -4,6 +4,10 @@ u-boot for Allwinner A10
 
 **sunxi**      Default branch. Most up to date and supports both A10 and A13.
 
+**sun4i**      Old A10 branch. No longer maintained.
+
+**sun5i**      Old A13 branch. No longer maintained.
+
 **lichee/**    Unmodified mirrors of original Allwinner sources
 
 **wip/**       Work in progress temporary feature branches.
