@@ -1,4 +1,4 @@
-u-boot for Allwinner A10
+u-boot for Allwinner A10 & A13
 
 # Branch information:
 
@@ -32,7 +32,7 @@ For A13 replace sun4i by sun5i
 
 # How to make a bootable sunxi SD-card
 
-A10 boots the SPL loader from block 8. This then loads actual u-boot from block 32 onwards, counted in 1KB blocks.
+A10 & A13 boots the SPL loader from block 8. This then loads actual u-boot from block 32 onwards, counted in 1KB blocks.
 
     dd if=spl/sunxi-spl.bin of=/dev/sdc bs=1024 seek=8
     dd if=u-boot.bin of=/dev/sdc bs=1024 seek=32
@@ -66,13 +66,9 @@ If no boot.scr is found then it will fall back to load script.bin & kernel uImag
 
 # Watchdog support
 
-wip/watchdog branch of u-boot has built-in watchdog support. Be warned that If the kernel is not up and running within the watchdog timeout (approximately 20 seconds) then the watchdog will automatically reboot.
+The watchdog command can be used to set a watchdog timeout. A timeout of 0 disables the watchdog. The watchdog have an upper limit of approximately 20 seconds.
 
-If your OS do not support watchdog then you need to disable the watchdog before booting the kernel by adding
-
-    watchdog 0
-
-to your boot.scr script.
+You can enable automatic watchdog support by building with CONFIG_WATCHDOG enabled. This makes the watchdog armed by default. Be warned that If the kernel is not up and running and poking the watchdog within the watchdog timeout (approximately 20 seconds) then the watchdog will automatically reboot the system.
 
 # Default environment
 ```
