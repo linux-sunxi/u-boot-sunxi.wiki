@@ -22,13 +22,21 @@ You need a suitable gcc ARM Linux GNUEABI toolchain installed and added to your 
 
 Then compile u-boot for A10 by running
 
-    make sun4i CROSS_COMPILE=arm-none-linux-gnueabi-
+    make 'boardtype' CROSS_COMPILE=arm-none-linux-gnueabi-
 
 or alternatively depending on how your toolchain is configured
 
-    make sun4i CROSS_COMPILE=arm-linux-gnueabi-
+    make 'boardtype' CROSS_COMPILE=arm-linux-gnueabi-
 
-For A13 replace sun4i by sun5i
+Available board types are:
+
+ sun4i          Generic A10
+ sun5i          Generic A13
+ a13_olinuxino  Olimex A13-OLinuXino (SPL)
+ cubieboard     Cubieboard (SPL)
+ mele_a1000     Mele A1000 (SPL)
+
+Boards with (SPL) include SPL loader to boot directly from SD-card.
 
 # How to make a bootable sunxi SD-card
 
