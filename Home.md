@@ -15,6 +15,7 @@ u-boot for Allwinner A10 & A13
 # Tags/Releases
 
 **v2012.10-sunxi**
+
 **v2011.09-sun4i**
 
 # How to compile u-boot
