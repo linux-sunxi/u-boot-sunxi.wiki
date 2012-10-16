@@ -34,6 +34,7 @@ Available board types are:
     sun5i          Generic A13
     a13_olinuxino  Olimex A13-OLinuXino (SPL)
     cubieboard     Cubieboard (SPL)
+    cubieboard_512 Cubieboard 512MB version (SPL)
     mele_a1000     Mele A1000 (SPL)
 
 Boards with (SPL) include SPL loader to boot directly from SD-card.
