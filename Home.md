@@ -2,7 +2,7 @@ u-boot for Allwinner A10 & A13
 
 # Branch information:
 
-**sunxi**      Default branch. Most up to date and supports both A10 and A13.
+**sunxi**      Default branch. Supports both A10 and A13.
 
 **lichee/**    Unmodified mirrors of original Allwinner sources
 
