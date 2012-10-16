@@ -39,6 +39,8 @@ Available board types are:
 
 Boards with (SPL) include SPL loader to boot directly from SD-card.
 
+To build natively on ARM hard-float systems you may need to install soft-float GCC libraries. On Ubuntu ARM and the like install gcc-multilib package to get these.
+
 # How to make a bootable sunxi SD-card
 
 A10 & A13 boots the SPL loader from block 8. This then loads actual u-boot from block 32 onwards, counted in 1KB blocks.
