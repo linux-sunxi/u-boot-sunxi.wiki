@@ -14,9 +14,9 @@ u-boot for Allwinner A10 & A13
 
 # Tags/Releases
 
-**v2012.10-sunxi**
+**v2012.10-sunxi** Current stable release. Board specific SPL to set correct DRAM parameters for the board.
 
-**v2011.09-sun4i**
+**v2011.09-sun4i** Older semi-stable release. SPL support för some 512MB systems, based on original Mele A1000 DRAM settings. Do not properly power the CPU core which may cause system instabilities.
 
 # How to compile u-boot
 
