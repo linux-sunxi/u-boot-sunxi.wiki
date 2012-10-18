@@ -35,6 +35,8 @@ Available board types are:
 
 Boards with (SPL) include SPL loader to boot directly from SD-card.
 
+If your board is not listed or is missing SPL support then see "Adding a new A1x board" below
+
 To build natively on ARM hard-float systems you may need to install soft-float GCC libraries. On Ubuntu ARM and the like install gcc-multilib package to get these.
 
 # How to make a bootable sunxi SD-card
@@ -70,6 +72,24 @@ Then translate this to a boot.scr by using the mkimage command
 If no boot.scr is found then it will fall back to load script.bin & kernel uImage from the first partition in FAT format
 
     fatload mmc 0 0x43000000 script.bin && fatload mmc 0 0x48000000 ${kernel} && watchdog 0 && bootm 0x48000000
+
+# Adding a new A1x board
+
+To add a new A1x based board to u-boot you need to collect some information about your board. The most reliable source of this information is to inspect the boot1 file header. Unfortunately it's not entirely trivial how to reach that.
+
+If you have UART console with access to u-boot loaded from NAND then you can dump the boot1 file header by running
+
+{{{md.w 0x42400000 0x2084}}}
+
+send the resulting output to me (henrik@henriknordstrom.net) together with a copy of your script.bin and the name of your board.
+
+Usually you can easily extract script.bin by holding down the key '2' on the console while booting and then connect to the device with USB cable. On most A1x devices the boot partition then shows up as a removable USB device.
+
+If you have console access but your u-boot do not allow you to halt the boot procedure then you can try replacing uboot.bin with the generic sun4i(A10) or sun5i(A13) versions to exract the information.
+
+If you don't have console access to u-boot but have a SD breakout board then you can push the generic sun4i_sdcon(A10) or sun5i_sdcon(A13) versions to enable u-boot console on the SD breakout board.
+
+Be warned that you may need to livesuit the device to restore NAND u-boot version to boot the Android from NAND again.
 
 # Watchdog support
 
