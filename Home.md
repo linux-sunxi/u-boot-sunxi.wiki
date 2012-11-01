@@ -32,8 +32,12 @@ Available board types are:
     cubieboard     Cubieboard (SPL)
     cubieboard_512 Cubieboard 512MB version (SPL)
     mele_a1000     Mele A1000 (SPL)
+    a13_mid        A common A13 based tablet (SPL)
+    hackberry      Hackberry 1GB (SPL)
+    mini-x         Mini-X TV Box (SPL)
 
 Boards with (SPL) include SPL loader to boot directly from SD-card.
+
 If your board worked with the old sun4i version, it is likely your board will boot using the mele_a1000 board settings! We still recommend doing the minor work required to add proper support for your device as described below!
 
 If your board is not listed or is missing SPL support then see "Adding a new A1x board" below
