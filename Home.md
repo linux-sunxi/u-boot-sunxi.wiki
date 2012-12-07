@@ -84,7 +84,7 @@ To add a new A1x based board to u-boot you need to collect some information abou
 
 If you have UART console with access to u-boot loaded from NAND then you can dump the boot1 file header by running
 
-    md.w 0x42400000 0x2084
+    md.b 0x42400000 0x2084
 
 
 send the resulting output to me (henrik@henriknordstrom.net) together with a copy of your script.bin and the name of your board.
