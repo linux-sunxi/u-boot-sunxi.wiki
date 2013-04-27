@@ -36,7 +36,7 @@ Available board types are:
     hackberry      Hackberry 1GB (SPL)
     mini-x         Mini-X TV Box (SPL)
     marsboard_a10  MarsBoard A10 (SPL)
-    marsboard_a13  MarsBoard A13 (SPL)  
+    som_a13        MarsBoard SOM-A13 (SPL)
 
 Boards with (SPL) include SPL loader to boot directly from SD-card.
 
