@@ -35,6 +35,8 @@ Available board types are:
     a13_mid        A common A13 based tablet (SPL)
     hackberry      Hackberry 1GB (SPL)
     mini-x         Mini-X TV Box (SPL)
+    marsboard_a10  MarsBoard A10 (SPL)
+    marsboard_a13  MarsBoard A13 (SPL)  
 
 Boards with (SPL) include SPL loader to boot directly from SD-card.
 
