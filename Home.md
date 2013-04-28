@@ -2,15 +2,23 @@ u-boot for Allwinner A10 & A13
 
 # Branch information:
 
-**sunxi**      Default branch. Supports both A10 and A13.
+**sunxi**      Stable branch. Supports both A10 and A13.
+
+**sunxi-current** Development branch closely tracking upstream
 
 **lichee/**    Unmodified mirrors of original Allwinner sources
 
 # Tags/Releases
 
-**v2012.10-sunxi** Current stable release. Board specific SPL to set correct DRAM parameters for the board.
+**v2013.04-sunxi** Pending stable release.
 
-**v2011.09-sun4i** Older semi-stable release. SPL support för some 512MB systems, based on original Mele A1000 DRAM settings. Do not properly power the CPU core which may cause system instabilities.
+**v2013.01-sunxi** Old release
+
+**v2013.01.01-sunxi** Old release
+ 
+**v2012.10-sunxi** Stable release. Board specific SPL to set correct DRAM parameters for the board.
+
+**v2011.09-sun4i** Old release. SPL support för some 512MB systems, based on original Mele A1000 DRAM settings. Do not properly power the CPU core which may cause system instabilities.
 
 # How to compile u-boot
 
