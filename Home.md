@@ -6,6 +6,12 @@ u-boot for Allwinner A10 & A13
 
 **sunxi-current** Development branch closely tracking upstream
 
+**wip/a20**    Development branch where changes for A20 is being staged
+
+**lichee-dev** NAND capable replacement for Allwinner A10 u-boot
+
+**lichee-dev-a20** NAND capable replacement for Allwinner A20 u-boot
+
 **lichee/**    Unmodified mirrors of original Allwinner sources
 
 # Tags/Releases
