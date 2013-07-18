@@ -1,8 +1,8 @@
-u-boot for Allwinner A10 & A13
+u-boot for Allwinner sunxi series of SoCs
 
 # Branch information:
 
-**sunxi**      Stable branch. Supports both A10 and A13.
+**sunxi**      Stable branch. Supports A10, A13 and A10s
 
 **sunxi-current** Development branch closely tracking upstream
 
