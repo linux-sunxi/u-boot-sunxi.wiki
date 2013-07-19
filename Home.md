@@ -38,27 +38,71 @@ or alternatively depending on how your toolchain is configured
 
     make 'boardtype' CROSS_COMPILE=arm-linux-gnueabi-
 
-Available board types are:
+See boards.cfg for a list of known board types.
 
-    sun4i          Generic A10
-    sun5i          Generic A13
-    a13_olinuxino  Olimex A13-OLinuXino (SPL)
-    cubieboard     Cubieboard (SPL)
-    cubieboard_512 Cubieboard 512MB version (SPL)
-    mele_a1000     Mele A1000 (SPL)
-    a13_mid        A common A13 based tablet (SPL)
-    hackberry      Hackberry 1GB (SPL)
-    mini-x         Mini-X TV Box (SPL)
-    marsboard-a10  MarsBoard A10 (SPL)
-    som-a13        MarsBoard SOM-A13 (SPL)
+As of 2013-07-19 the list contains
 
-Boards with (SPL) include SPL loader to boot directly from SD-card.
+	A10_MID_1GB
+	A10s-OLinuXino-M
+	A10s-OLinuXino-M_FEL
+	A13_MID
+	A13-OLinuXino
+	A13-OLinuXino_FEL
+	A13-OLinuXino_FEL_sdcon
+	A13-OLinuXinoM
+	A13-OLinuXinoM_FEL
+	A20-OLinuXino_MICRO
+	A20-OLinuXino_MICRO_FEL
+	Auxtek-T003
+	Auxtek-T004
+	ba10_tv_box
+	Coby_MID7042
+	Coby_MID8042
+	Coby_MID9742
+	Cubieboard
+	Cubieboard_FEL
+	Cubieboard_512
+	Cubieboard2
+	Cubieboard2_FEL
+	DNS_M82
+	EOMA68_A10
+	EOMA68_A10_SPL
+	EOMA68_A20
+	EOMA68_A20_SPL
+	Gooseberry_A721
+	H6
+	Hackberry
+	Hyundai_A7HD
+	INet97F-II
+	Mele_A1000
+	Mele_A1000G
+	Mele_A3700
+	Mini-X
+	Mini-X-1Gb
+	mk802
+	mk802-1gb
+	mk802_a10s
+	mk802ii
+	pcDuino
+	PoV_ProTab2_IPS9
+	PoV_ProTab2_IPS_3g
+	PoV_ProTab2_XXL
+	r7-tv-dongle
+	Sanei_N90
+	sun4i
+	sun4i_sdcon
+	sun5i
+	sun5i_uart1
+	sun5i_sdcon
+	uhost_u1a
+	wobo-i5
+	xzpad700
 
-If your board worked with the old sun4i version, it is likely your board will boot using the mele_a1000 board settings! We still recommend doing the minor work required to add proper support for your device as described below!
+If your board is not listed then see "Adding a new A1x board" below
 
-If your board is not listed or is missing SPL support then see "Adding a new A1x board" below
+Board names ending with _FEL are configured for USB-Booting.
 
-To build natively on ARM hard-float systems you may need to install soft-float GCC libraries. On Ubuntu ARM and the like install gcc-multilib package to get these.
+To build natively on ARM hard-float systems you may need to install soft-float GCC libraries. On Ubuntu ARM and the like install gcc-multilib package to get these. This is due to an u-boot upstream decision to always build u-boot soft-float on ARM.
 
 # How to make a bootable sunxi SD-card
 
