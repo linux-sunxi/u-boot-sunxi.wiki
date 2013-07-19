@@ -32,11 +32,7 @@ You need a suitable gcc ARM Linux GNUEABI toolchain installed and added to your 
 
 Then compile u-boot for A10 by running
 
-    make 'boardtype' CROSS_COMPILE=arm-none-linux-gnueabi-
-
-or alternatively depending on how your toolchain is configured
-
-    make 'boardtype' CROSS_COMPILE=arm-linux-gnueabi-
+    make 'boardtype' CROSS_COMPILE=arm-linux-gnueabihf-
 
 See boards.cfg for a list of known board types.
 
