@@ -1,4 +1,4 @@
-u-boot for Allwinner sunxi series of SoCs
+u-boot for Allwinner sunxi series of SoCs (A10, A13, A10s, and A20)
 
 # Branch information:
 
