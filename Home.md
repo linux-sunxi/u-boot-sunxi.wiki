@@ -2,11 +2,7 @@ u-boot for Allwinner sunxi series of SoCs (A10, A13, A10s, and A20)
 
 # Branch information:
 
-**sunxi**      Stable branch. Supports A10, A13 and A10s
-
-**sunxi-current** Development branch closely tracking upstream
-
-**wip/a20**    Development branch where changes for A20 is being staged
+**sunxi**      Main branch, tracks upstream u-boot master. Supports A10, A13, A10s and A20.
 
 **lichee-dev** NAND capable replacement for Allwinner A10 u-boot
 
@@ -16,13 +12,15 @@ u-boot for Allwinner sunxi series of SoCs (A10, A13, A10s, and A20)
 
 # Tags/Releases
 
-**v2013.04-sunxi** Pending stable release.
+**v2013.07-sunxi** Current release.
+
+**v2013.04-sunxi** Old release.
 
 **v2013.01-sunxi** Old release
 
 **v2013.01.01-sunxi** Old release
  
-**v2012.10-sunxi** Stable release. Board specific SPL to set correct DRAM parameters for the board.
+**v2012.10-sunxi** Old stable release. Board specific SPL to set correct DRAM parameters for the board.
 
 **v2011.09-sun4i** Old release. SPL support för some 512MB systems, based on original Mele A1000 DRAM settings. Do not properly power the CPU core which may cause system instabilities.
 
