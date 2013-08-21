@@ -199,10 +199,11 @@ stdout=serial
 
 How the SD-Card is used by u-boot-mmc, counted in 1KB blocks:
 
-    start size
-      0   8KB Unused, available for partition table etc.
-      8  24KB Initial SPL loader
-     32 512KB u-boot
-    544 128KB environment
-    672 352KB reserved
-    1024    - Free for partitions
+    sector start size
+       0      0   8KB Unused, available for partition table etc.
+      16      8  24KB Initial SPL loader
+      64     32 512KB u-boot
+    1088    544 128KB environment
+    1344    672 128KB Falcon mode boot params
+    1600    800 ----  Falcon mode kernel start
+    1024    - Free for partitions (higher if using Falcon boot)
