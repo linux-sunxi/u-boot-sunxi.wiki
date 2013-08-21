@@ -12,7 +12,9 @@ u-boot for Allwinner sunxi series of SoCs (A10, A13, A10s, and A20)
 
 # Tags/Releases
 
-**v2013.07-sunxi** Current release.
+**v2013.07-sunxi.2** Current release.
+
+**v2013.07-sunxi** Old release.
 
 **v2013.04-sunxi** Old release.
 
@@ -103,7 +105,9 @@ To build natively on ARM hard-float systems you may need to install soft-float G
 A10 & A13 boots the SPL loader from block 8. This then loads actual u-boot from block 32 onwards, counted in 1KB blocks.
 
     dd if=spl/sunxi-spl.bin of=/dev/sdc bs=1024 seek=8
-    dd if=u-boot.bin of=/dev/sdc bs=1024 seek=32
+    dd if=u-boot.img of=/dev/sdc bs=1024 seek=32
+
+Note: Earlier u-boot versions used u-boot.bin instead of u-boot.img. Using u-boot.img have always been supported, but the file is not automatically built prior to v2013.07-sunxi.2.
 
 You also need to partition the card to store `script.bin`, `uImage`, `boot.scr` (optional) and rootfs partition there. First partition should start at sector 2048 to leave sufficient space for uboot & environment.
 
