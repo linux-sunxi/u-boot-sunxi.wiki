@@ -12,7 +12,9 @@ u-boot for Allwinner sunxi series of SoCs (A10, A13, A10s, and A20)
 
 # Tags/Releases
 
-**v2013.07-sunxi.3** Current release. Functionally equivalent to v2013.07-sunxi, only adding u-boot-sunxi-with-spl.bin build output by default.
+**v2013.07-sunxi.4** Current release. Functionally equivalent to v2013.07-sunxi, only adding u-boot-sunxi-with-spl.bin build output by default.
+
+**v2013.07-sunxi.3** Broken release. See v2013.07-sunxi.4.
 
 **v2013.07-sunxi.2** Old release. Functionally equivalent to v2013.07-sunxi, only adding u-boot.img build output by default.
 
