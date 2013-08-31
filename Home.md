@@ -109,6 +109,10 @@ To build natively on ARM hard-float systems you may need to install soft-float G
 A10 & A13 boots the SPL loader from block 8. This then loads actual u-boot from block 40 onwards, counted in 1KB blocks. Replace /dev/sdX with the device name of your media
 
     dd if=u-boot-sunxi-with-spl.bin of=/dev/sdX bs=1024 seek=8
+
+or if you prefer to install the components separately
+
+    dd if=spl/sunxi-spl.bin of=/dev/sdX bs=1024 seek=8
     dd if=u-boot.img of=/dev/sdX bs=1024 seek=40
 
 If using v2013.07 or earlier then the procedure is slightly different
@@ -116,7 +120,7 @@ If using v2013.07 or earlier then the procedure is slightly different
     dd if=spl/sunxi-spl.bin of=/dev/sdX bs=1024 seek=8
     dd if=u-boot.bin of=/dev/sdX bs=1024 seek=32
 
-Remember to leave sufficient space for all u-boot files when partitioning the card. Recommended to have first partition start at sector 2048 (1MB), or much higher if using Falcon boot mode.
+Remember to leave sufficient space for all u-boot files when partitioning the card. Recommended to have first partition start at sector 2048 (1MB), or much higher if using Falcon boot mode. See Storage Map section below for details.
 
 # uEnv.txt support
 
@@ -204,7 +208,7 @@ stdout=serial
 
 # Storage map
 
-How the SD-Card is used by u-boot-mmc, counted in 1KB blocks:
+How the SD-Card is used by u-boot-mmc, counted in 512KB sectors / 1KB blocks:
 
     sector start size
        0      0   8KB Unused, available for partition table etc.
@@ -212,6 +216,5 @@ How the SD-Card is used by u-boot-mmc, counted in 1KB blocks:
       80     40 504KB u-boot  (sector 64 / 32KB for 2013.07 and earlier)
     1088    544 128KB environment
     1344    672 128KB Falcon mode boot params
-    1600    800 ----  Falcon mode kernel start
-    1024    - Free for partitions (higher if using Falcon boot)
-
+    1600    800  ---- Falcon mode kernel start
+    2048   1024     - Free for partitions (higher if using Falcon boot)
