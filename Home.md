@@ -1,5 +1,7 @@
 u-boot for Allwinner sunxi series of SoCs (A10, A13, A10s, and A20)
 
+linux-sunxi u-boot is fully SPL enabled which means it supports booting directly on the bare metal with no help from the Allwinner bootloaders. U-Boot SPL fully replaces Allwinner boot0 & boot1.
+
 # Branch information:
 
 **sunxi**      Main branch, tracks upstream u-boot master. Supports A10, A13, A10s and A20.
