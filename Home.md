@@ -100,7 +100,7 @@ As of 2013-07-19 the list contains
 	wobo-i5
 	xzpad700
 
-If your board is not listed then see "Adding a new A1x board" below
+If your board is not listed then see "Adding a new board" below
 
 Board names ending with _FEL are configured for USB-Booting.
 
@@ -149,9 +149,9 @@ If no boot.scr is found then it will fall back to load script.bin & kernel uImag
 
     fatload mmc 0 0x43000000 script.bin && fatload mmc 0 0x48000000 ${kernel} && watchdog 0 && bootm 0x48000000
 
-# Adding a new A1x board
+# Adding a new board
 
-To add a new A1x based board to u-boot you need to collect some information about your board. The most reliable source of this information is to inspect the boot1 file header. Unfortunately it's not entirely trivial how to reach that.
+To add a new board to u-boot you need to collect some information about your board. The most reliable source of this information is to inspect the boot1 file header. Unfortunately it's not entirely trivial how to reach that.
 
 If you have UART console with access to u-boot loaded from NAND then you can dump the boot1 file header by running
 
