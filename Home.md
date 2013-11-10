@@ -42,63 +42,73 @@ Then compile u-boot for A10 by running
 
 See boards.cfg for a list of known board types.
 
-As of 2013-07-19 the list contains
+As of 2013-10-10 the list contains (in the alphabetic order):
 
-	A10_MID_1GB
-	A10s-OLinuXino-M
-	A10s-OLinuXino-M_FEL
-	A13_MID
-	A13-OLinuXino
-	A13-OLinuXino_FEL
-	A13-OLinuXino_FEL_sdcon
-	A13-OLinuXinoM
-	A13-OLinuXinoM_FEL
-	A20-OLinuXino_MICRO
-	A20-OLinuXino_MICRO_FEL
-	Auxtek-T003
-	Auxtek-T004
+	a10_mid_1gb
+	a10s-olinuxino-m
+	a10s-olinuxino-m_fel
+	a13-olinuxino
+	a13-olinuxino_fel
+	a13-olinuxino_fel_sdcon
+	a13-olinuxinom
+	a13-olinuxinom_fel
+	a13_mid
+	a20-olinuxino_micro
+	a20-olinuxino_micro_fel
+	auxtek-t003
+	auxtek-t004
 	ba10_tv_box
-	Coby_MID7042
-	Coby_MID8042
-	Coby_MID9742
-	Cubieboard
-	Cubieboard_FEL
-	Cubieboard_512
-	Cubieboard2
-	Cubieboard2_FEL
-	DNS_M82
-	EOMA68_A10
-	EOMA68_A10_SPL
-	EOMA68_A20
-	EOMA68_A20_SPL
-	Gooseberry_A721
-	H6
-	Hackberry
-	Hyundai_A7HD
-	INet97F-II
-	Mele_A1000
-	Mele_A1000G
-	Mele_A3700
-	Mini-X
-	Mini-X-1Gb
+	coby_mid7042
+	coby_mid8042
+	coby_mid9742
+	cubieboard
+	cubieboard2
+	cubieboard2_fel
+	cubietruck
+	cubietruck_fel
+	cubieboard_512
+	cubieboard_fel
+	dns_m82
+	eoma68_a10
+	eoma68_a10_fel
+	eoma68_a20
+	eoma68_a20_fel
+	eu3000
+	gooseberry_a721
+	h6
+	hackberry
+	hyundai_a7hd
+	inet97f-ii
+	marsboard_a10
+	marsboard_a20
+	marsboard_a20_debug
+	megafeis_a08
+	mele_a1000
+	mele_a1000_fel
+	mele_a1000g
+	mele_a3700
+	mini-x
+	mini-x-1gb
+	mini-x_a10s
 	mk802
 	mk802-1gb
 	mk802_a10s
 	mk802ii
-	pcDuino
-	PoV_ProTab2_IPS9
-	PoV_ProTab2_IPS_3g
-	PoV_ProTab2_XXL
+	pcduino
+	pengpod1000
+	pengpod700
+	pov_protab2_ips9
+	pov_protab2_ips_3g
+	pov_protab2_xxl
 	r7-tv-dongle
-	Sanei_N90
+	sanei_n90
 	sun4i
 	sun4i_sdcon
 	sun5i
-	sun5i_uart1
 	sun5i_sdcon
+	sun5i_uart1
 	uhost_u1a
 	wobo-i5
-	xzpad700
 
 If your board is not listed then see "Adding a new board" below
 
