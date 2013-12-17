@@ -47,7 +47,7 @@ As of 2013-10-10 the list contains (in the alphabetic order):
 	a10_mid_1gb
 	a10s-olinuxino-m
 	a10s-olinuxino-m_fel
-	a13-olinuxino
+	A13-OLinuXino
 	a13-olinuxino_fel
 	a13-olinuxino_fel_sdcon
 	a13-olinuxinom
