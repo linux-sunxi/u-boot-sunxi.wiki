@@ -40,6 +40,8 @@ Then compile u-boot for A10 by running
 
     make 'boardtype' CROSS_COMPILE=arm-linux-gnueabihf-
 
+(v2014 release: make 'boardtype'_config CROSS_COMPILE=arm-linux-gnueabihf- ) 
+
 See boards.cfg for a list of known board types.
 
 As of 2013-10-10 the list contains (in the alphabetic order):
