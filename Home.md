@@ -46,71 +46,91 @@ See boards.cfg for a list of known board types.
 
 As of 2013-10-10 the list contains (in the alphabetic order):
 
-	a10_mid_1gb
-	a10s-olinuxino-m
-	a10s-olinuxino-m_fel
+	A10_MID_1GB
+	A10-OLinuXino-Lime
+	A10s-OLinuXino-M
+	A10s-OLinuXino-M_FEL
 	A13-OLinuXino
-	a13-olinuxino_fel
-	a13-olinuxino_fel_sdcon
-	a13-olinuxinom
-	a13-olinuxinom_fel
-	a13_mid
-	a20-olinuxino_micro
-	a20-olinuxino_micro_fel
-	auxtek-t003
-	auxtek-t004
+	A13-OLinuXino_FEL
+	A13-OLinuXino_FEL_sdcon
+	A13-OLinuXinoM
+	A13-OLinuXinoM_FEL
+	A13_MID
+	A20-OLinuXino_MICRO
+	A20-OLinuXino_MICRO_FEL
+	Auxtek-T003
+	Auxtek-T004
 	ba10_tv_box
-	coby_mid7042
-	coby_mid8042
-	coby_mid9742
-	cubieboard
-	cubieboard2
-	cubieboard2_fel
-	cubietruck
-	cubietruck_fel
-	cubieboard_512
-	cubieboard_fel
-	dns_m82
-	eoma68_a10
-	eoma68_a10_fel
-	eoma68_a20
-	eoma68_a20_fel
-	eu3000
-	gooseberry_a721
-	h6
-	hackberry
-	hyundai_a7hd
-	inet97f-ii
-	marsboard_a10
-	marsboard_a20
-	marsboard_a20_debug
-	megafeis_a08
-	mele_a1000
-	mele_a1000_fel
-	mele_a1000g
-	mele_a3700
-	mini-x
-	mini-x-1gb
-	mini-x_a10s
+	Coby_MID7042
+	Coby_MID8042
+	Coby_MID9742
+	Iteaduino_Plus_A10
+	Iteaduino_Plus_A20
+	Colombus
+	Ippo_q8h
+	Cubieboard
+	Cubieboard2
+	Cubieboard2_FEL
+	Cubietruck
+	Cubietruck_FEL
+	Cubieboard_FEL
+	DNS_M82
+	EOMA68_A10
+	EOMA68_A10_FEL
+	EOMA68_A20
+	EOMA68_A20_FEL
+	EU3000
+	Gooseberry_A721
+	H6
+	Hackberry
+	HCore_HC860
+	Hyundai_A7HD
+	i12-tvbox
+	Interra-3
+	INet_86VZ
+	INet_86VZ_FEL
+	INet97F-II
+	INet_K70HC
+	Jesurun-Q5
+	K1001L1C
+	Linksprite_pcDuino3
+	Marsboard_A10
+	Marsboard_A20
+	Marsboard_A20_debug
+	Megafeis_A08
+	Mele_A1000
+	Mele_A1000_FEL
+	Mele_A1000G
+	Mele_A3700
+	merrii_m2
+	Mini-X
+	Mini-X-1Gb
+	Mini-X_A10s
 	mk802
 	mk802-1gb
 	mk802_a10s
+	mk802ii_A20
 	mk802ii
-	pcduino
+	mk808c_A20
+	pcDuino
 	pengpod1000
 	pengpod700
-	pov_protab2_ips9
-	pov_protab2_ips_3g
-	pov_protab2_xxl
+	PoV_ProTab2_IPS9
+	PoV_ProTab2_IPS_3g
+	PoV_ProTab2_XXL
 	r7-tv-dongle
-	sanei_n90
+	Sanei_N90
 	sun4i
 	sun4i_sdcon
 	sun5i
 	sun5i_sdcon
 	sun5i_uart1
 	uhost_u1a
+	Wexler_TAB_7200
 	wobo-i5
+	xzpad700
+	zatab
+
 
 If your board is not listed then see "Adding a new board" below
 
