@@ -60,6 +60,7 @@ As of 2013-10-10 the list contains (in the alphabetic order):
 	A20-OLinuXino_MICRO_FEL
 	Auxtek-T003
 	Auxtek-T004
+	Bananapi
 	ba10_tv_box
 	Coby_MID7042
 	Coby_MID8042
