@@ -102,6 +102,7 @@ As of 2013-10-10 the list contains (in the alphabetic order):
 	Mele_A1000_FEL
 	Mele_A1000G
 	Mele_A3700
+	Merrii_Hummingbird_A20
 	merrii_m2
 	Mini-X
 	Mini-X-1Gb
