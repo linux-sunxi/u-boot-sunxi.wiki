@@ -244,7 +244,7 @@ stdout=serial
 
 # Storage map
 
-How the SD-Card is used by u-boot-mmc, counted in 512KB sectors / 1KB blocks:
+How the SD-Card is used by u-boot-mmc, counted in 512B sectors / 1KB blocks:
 
     sector start size
        0      0   8KB Unused, available for partition table etc.
