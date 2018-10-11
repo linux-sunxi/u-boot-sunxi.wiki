@@ -229,7 +229,7 @@ bootcmd=if run loadbootenv; then \
                 echo Jumping to ${bootscr}; \
                 source ${scriptaddr}; \
         fi; \
-        run setargs boot_mmc;"
+        run setargs boot_mmc;
 bootdelay=3                                                                           
 console=ttyS0,115200                                                                  
 kernel=uImage                                                                         
